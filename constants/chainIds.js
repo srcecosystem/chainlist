@@ -186,6 +186,7 @@ export default {
   "5042": "arc",
   "5050": "skate",
   "5112": "ham",
+  "5291": "src-chain",
   "5330": "superseed",
   "5432": "yeying",
   "5464": "saga",
